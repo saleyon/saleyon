@@ -27,12 +27,16 @@ I am a passionate computer science student interested in building intelligent sy
 ## 🛠️ Technologies & Tools
 
 - Python
+- Java
+- JavaScript
+- PHP
 - C++
 - Git & GitHub
 - Scikit-learn
 - Pandas
 - NumPy
 - PyTorch
+- HTML and CSS
 
 ---
 
